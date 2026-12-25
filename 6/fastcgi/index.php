@@ -14,7 +14,7 @@ namespace docker {
 					$field = $this->loginFormField(...$args);
 		
 					return \preg_replace_callback(
-						"/name='auth\[server\]' value='' title='(?:[^']+)'/",
+						"/name='auth\[server\]' aria-labelledby='label-server' value='' title='(?:[^']+)'/",
 						static function (array $matches): string {
 							return \str_replace(
 								"value=''",
